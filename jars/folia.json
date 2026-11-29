@@ -4,12 +4,12 @@
     "type": "server",
     "data": {
         "26.3": {
-            "url": "https://fill-data.papermc.io/v1/objects/956054a5af3f4ee54f16fa1e0d01cd9d725d92609ba0387c390a78551d63f32f/folia-26.3-28.jar",
+            "url": "https://fill-data.papermc.io/v1/objects/23ad3858f82e4d03cf2a61c6f5089ce3f1a2d1211b67895be8f7d4816130e714/folia-26.3-29.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "956054a5af3f4ee54f16fa1e0d01cd9d725d92609ba0387c390a78551d63f32f"
+                "sha256": "23ad3858f82e4d03cf2a61c6f5089ce3f1a2d1211b67895be8f7d4816130e714"
             },
-            "build": 28,
+            "build": 29,
             "type": "stable"
         },
         "26.2": {
