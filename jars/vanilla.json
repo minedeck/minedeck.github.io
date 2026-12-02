@@ -3,6 +3,14 @@
     "platform": "vanilla",
     "type": "server",
     "data": {
+        "26.4-pre-3": {
+            "url": "https://piston-data.mojang.com/v1/objects/c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1/server.jar",
+            "checksum": {
+                "sha1": "c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1",
+                "sha256": null
+            },
+            "type": "snapshot"
+        },
         "26.4-pre-2": {
             "url": "https://piston-data.mojang.com/v1/objects/63feac922579f0c3e0081bf1c41613de8feb5db9/server.jar",
             "checksum": {
@@ -6555,18 +6563,18 @@
             },
             "type": "release"
         },
-        "1.6.3": {
-            "url": "https://launcher.mojang.com/v1/objects/5a4c69bdf7c4a9aa9580096805d8497ba7721e05/server.jar",
-            "checksum": {
-                "sha1": "5a4c69bdf7c4a9aa9580096805d8497ba7721e05",
-                "sha256": null
-            },
-            "type": "snapshot"
-        },
         "13w37b": {
             "url": "https://launcher.mojang.com/v1/objects/f6322a6791bbeabac94cbaa1cf9b779ad88b120f/server.jar",
             "checksum": {
                 "sha1": "f6322a6791bbeabac94cbaa1cf9b779ad88b120f",
+                "sha256": null
+            },
+            "type": "snapshot"
+        },
+        "1.6.3": {
+            "url": "https://launcher.mojang.com/v1/objects/5a4c69bdf7c4a9aa9580096805d8497ba7721e05/server.jar",
+            "checksum": {
+                "sha1": "5a4c69bdf7c4a9aa9580096805d8497ba7721e05",
                 "sha256": null
             },
             "type": "snapshot"
@@ -6795,18 +6803,18 @@
             },
             "type": "release"
         },
-        "1.4.6": {
-            "url": "https://launcher.mojang.com/v1/objects/a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c/server.jar",
-            "checksum": {
-                "sha1": "a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c",
-                "sha256": null
-            },
-            "type": "release"
-        },
         "1.4.5": {
             "url": "https://launcher.mojang.com/v1/objects/c12fd88a8233d2c517dbc8196ba2ae855f4d36ea/server.jar",
             "checksum": {
                 "sha1": "c12fd88a8233d2c517dbc8196ba2ae855f4d36ea",
+                "sha256": null
+            },
+            "type": "release"
+        },
+        "1.4.6": {
+            "url": "https://launcher.mojang.com/v1/objects/a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c/server.jar",
+            "checksum": {
+                "sha1": "a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c",
                 "sha256": null
             },
             "type": "release"
