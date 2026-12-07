@@ -3,6 +3,15 @@
     "platform": "paper",
     "type": "server",
     "data": {
+        "26.4-rc-1": {
+            "url": "https://fill-data.papermc.io/v1/objects/fd6873793e84739eb56f22a6124f792af20af17a5883f2587d3ead95f2037ea1/paper-26.4-rc-1-37.jar",
+            "checksum": {
+                "sha1": null,
+                "sha256": "fd6873793e84739eb56f22a6124f792af20af17a5883f2587d3ead95f2037ea1"
+            },
+            "build": 37,
+            "type": "alpha"
+        },
         "26.3": {
             "url": "https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar",
             "checksum": {
