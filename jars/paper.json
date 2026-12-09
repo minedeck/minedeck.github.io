@@ -3,13 +3,22 @@
     "platform": "paper",
     "type": "server",
     "data": {
-        "26.4-rc-2": {
-            "url": "https://fill-data.papermc.io/v1/objects/d6a8c8f2a9856da689ff3a702c280591cc33384fef41c246f0850153ee8f214a/paper-26.4-rc-2-48.jar",
+        "26.4": {
+            "url": "https://fill-data.papermc.io/v1/objects/1972d2686263cb3419436c0bf3f3a688c7ea870cd415afdee46acc6d52d0af58/paper-26.4-53.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "d6a8c8f2a9856da689ff3a702c280591cc33384fef41c246f0850153ee8f214a"
+                "sha256": "1972d2686263cb3419436c0bf3f3a688c7ea870cd415afdee46acc6d52d0af58"
             },
-            "build": 48,
+            "build": 53,
+            "type": "alpha"
+        },
+        "26.4-rc-2": {
+            "url": "https://fill-data.papermc.io/v1/objects/e5f8718b6c3e9aa073fa8a10d77900a99943f6bc44835b111ee9ac282dee6593/paper-26.4-rc-2-49.jar",
+            "checksum": {
+                "sha1": null,
+                "sha256": "e5f8718b6c3e9aa073fa8a10d77900a99943f6bc44835b111ee9ac282dee6593"
+            },
+            "build": 49,
             "type": "alpha"
         },
         "26.4-rc-1": {

@@ -13,13 +13,13 @@
             "build": "66.1.11"
         },
         "26.2": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.5/forge-26.2-65.1.5-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.7/forge-26.2-65.1.7-installer.jar",
             "checksum": {
-                "sha1": "0746b1dc6d93abb4b84f3f924009591b6c85eb80",
+                "sha1": "469bf1cc8e3dcae8518d3d30e567458bdce27d1c",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "65.1.5"
+            "build": "65.1.7"
         },
         "26.1.2": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.5/forge-26.1.2-64.1.5-installer.jar",

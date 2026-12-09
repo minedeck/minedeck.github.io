@@ -3,6 +3,13 @@
     "platform": "fabric",
     "type": "server",
     "data": {
+        "26.4": {
+            "url": "https://meta.fabricmc.net/v2/versions/loader/26.4/0.20.1/1.1.2/server/jar",
+            "checksum": null,
+            "loader": "0.20.1",
+            "installer": "1.1.2",
+            "type": "stable"
+        },
         "26.3": {
             "url": "https://meta.fabricmc.net/v2/versions/loader/26.3/0.20.1/1.1.2/server/jar",
             "checksum": null,
