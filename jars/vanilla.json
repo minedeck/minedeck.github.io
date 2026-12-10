@@ -3,6 +3,14 @@
     "platform": "vanilla",
     "type": "server",
     "data": {
+        "26.4.1-rc-1": {
+            "url": "https://piston-data.mojang.com/v1/objects/3421d558ac681505722d22bead7ce1d317265e54/server.jar",
+            "checksum": {
+                "sha1": "3421d558ac681505722d22bead7ce1d317265e54",
+                "sha256": null
+            },
+            "type": "snapshot"
+        },
         "26.4": {
             "url": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar",
             "checksum": {

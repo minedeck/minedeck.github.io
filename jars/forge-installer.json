@@ -3,6 +3,15 @@
     "platform": "forge-installer",
     "type": "server",
     "data": {
+        "26.4": {
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.0/forge-26.4-67.0.0-installer.jar",
+            "checksum": {
+                "sha1": "90544feb47f13e1f8e2f501570e0337fe40021cf",
+                "sha256": null
+            },
+            "type": "latest",
+            "build": "67.0.0"
+        },
         "26.3": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.11/forge-26.3-66.1.11-installer.jar",
             "checksum": {
