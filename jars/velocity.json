@@ -4,12 +4,12 @@
     "type": "proxy",
     "data": {
         "4.3.2-SNAPSHOT": {
-            "url": "https://fill-data.papermc.io/v1/objects/b0f6f8cc2e626da9a9064a88f6d1057cc541b2deb3816775e8520f100baa1111/velocity-4.3.2-SNAPSHOT-56.jar",
+            "url": "https://fill-data.papermc.io/v1/objects/6622980619aead6af068aa92cc4d0b2078c1e1e58720d17afde213149397c9df/velocity-4.3.2-SNAPSHOT-59.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "b0f6f8cc2e626da9a9064a88f6d1057cc541b2deb3816775e8520f100baa1111"
+                "sha256": "6622980619aead6af068aa92cc4d0b2078c1e1e58720d17afde213149397c9df"
             },
-            "build": 56,
+            "build": 59,
             "type": "beta"
         },
         "4.3.1": {

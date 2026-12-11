@@ -4,13 +4,13 @@
     "type": "server",
     "data": {
         "26.4": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.0/forge-26.4-67.0.0-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.2/forge-26.4-67.0.2-installer.jar",
             "checksum": {
-                "sha1": "90544feb47f13e1f8e2f501570e0337fe40021cf",
+                "sha1": "d2dc9e65850edd65d0486d44ed9b88fff470f9c4",
                 "sha256": null
             },
             "type": "latest",
-            "build": "67.0.0"
+            "build": "67.0.2"
         },
         "26.3": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.11/forge-26.3-66.1.11-installer.jar",
