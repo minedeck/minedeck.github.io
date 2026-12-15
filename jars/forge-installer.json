@@ -4,40 +4,40 @@
     "type": "server",
     "data": {
         "26.4": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.4/forge-26.4-67.0.4-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.5/forge-26.4-67.0.5-installer.jar",
             "checksum": {
-                "sha1": "763ea8b0f7f33a5c282fddfa14adf0133057ec0c",
+                "sha1": "ab146ebf56227f023cf2516d97c5eda4fc48ce87",
                 "sha256": null
             },
             "type": "latest",
-            "build": "67.0.4"
+            "build": "67.0.5"
         },
         "26.3": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.11/forge-26.3-66.1.11-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.12/forge-26.3-66.1.12-installer.jar",
             "checksum": {
-                "sha1": "d36b24ba814f092978bdbb4107bf6b06dc4fd8f4",
+                "sha1": "acc6a18c94de3a2d57323f8e25bd4bafc3a6cd41",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "66.1.11"
+            "build": "66.1.12"
         },
         "26.2": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.8/forge-26.2-65.1.8-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.9/forge-26.2-65.1.9-installer.jar",
             "checksum": {
-                "sha1": "025809e2d53966ff94d037795ac9220cdc0a60e6",
+                "sha1": "89919ac6914a29f39cce7b8ee3c9dbae50aa929b",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "65.1.8"
+            "build": "65.1.9"
         },
         "26.1.2": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.5/forge-26.1.2-64.1.5-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.7/forge-26.1.2-64.1.7-installer.jar",
             "checksum": {
-                "sha1": "b24a1c0640b88579f5bb86f3d8ad37469c2c7b62",
+                "sha1": "14d83d20b6587ea8c183b1b3451a93cd85aca2f8",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "64.1.5"
+            "build": "64.1.7"
         },
         "26.1.1": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.1-63.0.2/forge-26.1.1-63.0.2-installer.jar",
