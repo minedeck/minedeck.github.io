@@ -202,13 +202,13 @@
             "build": "48.1.0"
         },
         "1.20.1": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-installer.jar",
             "checksum": {
-                "sha1": "585dd6071897becaed3b09bff4c3d9559e0cbc75",
+                "sha1": "f0cc7ca229a7df939e17357ebf8078401879bd29",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "47.4.28"
+            "build": "47.4.32"
         },
         "1.20": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20-46.0.14/forge-1.20-46.0.14-installer.jar",
