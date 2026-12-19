@@ -4,49 +4,49 @@
     "type": "server",
     "data": {
         "26.4.1": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.0/forge-26.4.1-68.0.0-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.1/forge-26.4.1-68.0.1-installer.jar",
             "checksum": {
-                "sha1": "a24a139c9f52f5ef873043345f8433d54eb3de80",
+                "sha1": "473876c63f20d393713af37090362e9f3a438e2b",
                 "sha256": null
             },
             "type": "latest",
-            "build": "68.0.0"
+            "build": "68.0.1"
         },
         "26.4": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.7/forge-26.4-67.0.7-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.8/forge-26.4-67.0.8-installer.jar",
             "checksum": {
-                "sha1": "2b4e6ff1de9af968bc4ebd251a5d469593a512a8",
+                "sha1": "a294978a627da62d5bc939ec24c8943c71003ca2",
                 "sha256": null
             },
             "type": "latest",
-            "build": "67.0.7"
+            "build": "67.0.8"
         },
         "26.3": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.12/forge-26.3-66.1.12-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.13/forge-26.3-66.1.13-installer.jar",
             "checksum": {
-                "sha1": "acc6a18c94de3a2d57323f8e25bd4bafc3a6cd41",
+                "sha1": "c388121002abbcef5603ff505f298af04082e484",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "66.1.12"
+            "build": "66.1.13"
         },
         "26.2": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.9/forge-26.2-65.1.9-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.10/forge-26.2-65.1.10-installer.jar",
             "checksum": {
-                "sha1": "89919ac6914a29f39cce7b8ee3c9dbae50aa929b",
+                "sha1": "c2cc966ee031a135d66815a6dbcd57ac1620fcdf",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "65.1.9"
+            "build": "65.1.10"
         },
         "26.1.2": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.7/forge-26.1.2-64.1.7-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.8/forge-26.1.2-64.1.8-installer.jar",
             "checksum": {
-                "sha1": "14d83d20b6587ea8c183b1b3451a93cd85aca2f8",
+                "sha1": "22f324eda3c0252fc322ec1c04ee152a6705ccbe",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "64.1.7"
+            "build": "64.1.8"
         },
         "26.1.1": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.1-63.0.2/forge-26.1.1-63.0.2-installer.jar",
@@ -67,13 +67,13 @@
             "build": "62.0.9"
         },
         "1.21.11": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.11-61.2.4/forge-1.21.11-61.2.4-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.11-61.2.6/forge-1.21.11-61.2.6-installer.jar",
             "checksum": {
-                "sha1": "d110e0020d37995f8d7bf92fb6b90b0aa34ec4c2",
+                "sha1": "fb64edda26b4bb58b6d2aac5c874c23f78db17e3",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "61.2.4"
+            "build": "61.2.6"
         },
         "1.21.10": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.10-60.1.18/forge-1.21.10-60.1.18-installer.jar",
@@ -148,13 +148,13 @@
             "build": "53.1.16"
         },
         "1.21.1": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.20/forge-1.21.1-52.1.20-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.22/forge-1.21.1-52.1.22-installer.jar",
             "checksum": {
-                "sha1": "e8dad3b52d88cc33badf3597b9f5a502e53e89e4",
+                "sha1": "7747e17b19d2ec3524b5c47c10ba3e8703377773",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "52.1.20"
+            "build": "52.1.22"
         },
         "1.21": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21-51.0.33/forge-1.21-51.0.33-installer.jar",
@@ -166,13 +166,13 @@
             "build": "51.0.33"
         },
         "1.20.6": {
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.6-50.2.14/forge-1.20.6-50.2.14-installer.jar",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.6-50.2.17/forge-1.20.6-50.2.17-installer.jar",
             "checksum": {
-                "sha1": "051824877e9f4e3000af79f2ff7306b48fd90cf5",
+                "sha1": "086ae4b7828d1c086819d3125ccb1a98aba18bc5",
                 "sha256": null
             },
             "type": "recommended",
-            "build": "50.2.14"
+            "build": "50.2.17"
         },
         "1.20.4": {
             "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.4-49.2.13/forge-1.20.4-49.2.13-installer.jar",
