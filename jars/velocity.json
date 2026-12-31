@@ -3,13 +3,22 @@
     "platform": "velocity",
     "type": "proxy",
     "data": {
-        "4.4.2-SNAPSHOT": {
-            "url": "https://fill-data.papermc.io/v1/objects/7d66f450ad52088eebbe7405fcba2e20dfddd4abf614eb9219b8885ea89c37aa/velocity-4.4.2-SNAPSHOT-3.jar",
+        "4.4.2": {
+            "url": "https://fill-data.papermc.io/v1/objects/14b79bd5d7fb75217d5933ba5582e41b4dcaf67a16e428c6969970430a214b7d/velocity-4.4.2-1.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "7d66f450ad52088eebbe7405fcba2e20dfddd4abf614eb9219b8885ea89c37aa"
+                "sha256": "14b79bd5d7fb75217d5933ba5582e41b4dcaf67a16e428c6969970430a214b7d"
             },
-            "build": 3,
+            "build": 1,
+            "type": "stable"
+        },
+        "4.4.2-SNAPSHOT": {
+            "url": "https://fill-data.papermc.io/v1/objects/540bdf1832790bbaa475f37c29a8d1279495e126c7e1fadca0c871f4f33828a8/velocity-4.4.2-SNAPSHOT-4.jar",
+            "checksum": {
+                "sha1": null,
+                "sha256": "540bdf1832790bbaa475f37c29a8d1279495e126c7e1fadca0c871f4f33828a8"
+            },
+            "build": 4,
             "type": "beta"
         },
         "4.4.1": {
