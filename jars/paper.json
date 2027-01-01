@@ -4,12 +4,12 @@
     "type": "server",
     "data": {
         "26.4.1": {
-            "url": "https://fill-data.papermc.io/v1/objects/63ed116cc87ad2741044ee235b12f1bbcceddbf5699dfbfda6b528e2acf64010/paper-26.4.1-94.jar",
+            "url": "https://fill-data.papermc.io/v1/objects/d019a57554c754cdd16e3efda32cedc73834b6296e8af58f9e038156f7622148/paper-26.4.1-102.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "63ed116cc87ad2741044ee235b12f1bbcceddbf5699dfbfda6b528e2acf64010"
+                "sha256": "d019a57554c754cdd16e3efda32cedc73834b6296e8af58f9e038156f7622148"
             },
-            "build": 94,
+            "build": 102,
             "type": "beta"
         },
         "26.4": {
@@ -40,12 +40,12 @@
             "type": "alpha"
         },
         "26.3": {
-            "url": "https://fill-data.papermc.io/v1/objects/4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80/paper-26.3-278.jar",
+            "url": "https://fill-data.papermc.io/v1/objects/4742877938f3d1d2b336852d002b00aa1438f6ff4ee074ac9d567accc9e9ab28/paper-26.3-279.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80"
+                "sha256": "4742877938f3d1d2b336852d002b00aa1438f6ff4ee074ac9d567accc9e9ab28"
             },
-            "build": 278,
+            "build": 279,
             "type": "stable"
         },
         "26.3-rc-3": {

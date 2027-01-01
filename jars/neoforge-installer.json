@@ -4,31 +4,31 @@
     "type": "server",
     "data": {
         "1.26.3": {
-            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-installer.jar",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.122/neoforge-26.3.0.122-installer.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "59c2e0cc29382afba2935f8314e42d5f4ce8b22b361a7ed27a15cedcd21a7309"
+                "sha256": "0c2cf42cc3ea2147c97c889671fc9f7dcd59d302327035e2806e4f794fe29770"
             },
             "type": "stable",
-            "build": "26.3.0.119"
+            "build": "26.3.0.122"
         },
         "1.26.2": {
-            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.95/neoforge-26.2.0.95-installer.jar",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.96/neoforge-26.2.0.96-installer.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "2805c5c90a31223815979aa9feaaf7fb3a1859d5c09cdd8d6c8a14442ab6f2a8"
+                "sha256": "e21f624999c2f729536e73669295aa25eeef749e22e74b9f4af3657e623af34b"
             },
             "type": "stable",
-            "build": "26.2.0.95"
+            "build": "26.2.0.96"
         },
         "1.26.1": {
-            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.130/neoforge-26.1.2.130-installer.jar",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.132/neoforge-26.1.2.132-installer.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "69f726f2cb88755cb2a3d1dfb1cd36639594e511af00e5e242ed79122a29723f"
+                "sha256": "c8c94e22b4d9aaf018b91233b0117507df36d62d7f48a4875a87e5743996d674"
             },
             "type": "stable",
-            "build": "26.1.2.130"
+            "build": "26.1.2.132"
         },
         "1.21.11": {
             "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.11.48/neoforge-21.11.48-installer.jar",
