@@ -4,12 +4,12 @@
     "type": "server",
     "data": {
         "26.4.1": {
-            "url": "https://fill-data.papermc.io/v1/objects/d019a57554c754cdd16e3efda32cedc73834b6296e8af58f9e038156f7622148/paper-26.4.1-102.jar",
+            "url": "https://fill-data.papermc.io/v1/objects/38225082f7085ce6c45e684baf1713f52663cbd1baa0c44a2c9497f1bb6e6944/paper-26.4.1-103.jar",
             "checksum": {
                 "sha1": null,
-                "sha256": "d019a57554c754cdd16e3efda32cedc73834b6296e8af58f9e038156f7622148"
+                "sha256": "38225082f7085ce6c45e684baf1713f52663cbd1baa0c44a2c9497f1bb6e6944"
             },
-            "build": 102,
+            "build": 103,
             "type": "beta"
         },
         "26.4": {
